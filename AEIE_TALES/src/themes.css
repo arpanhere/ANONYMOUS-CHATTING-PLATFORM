@@ -1,0 +1,472 @@
+/* ============================================================
+   THEME SYSTEM — data-theme attribute overrides root variables
+   ============================================================ */
+
+/* ── 1. JAPANESE CHERRY BLOSSOM ── */
+[data-theme="cherry-blossom"] {
+  --bg-color: #1a0a12;
+  --bg-panel: rgba(60, 15, 35, 0.75);
+  --neon-cyan: #ffb7c5;
+  --neon-pink: #ff6b9d;
+  --neon-green: #f4a0b5;
+  --neon-yellow: #ffd6e0;
+  --text-main: #ffe8ee;
+  --text-muted: #b07090;
+  --font-display: 'Noto Serif JP', serif;
+  --font-mono: 'M PLUS Rounded 1c', sans-serif;
+  --scanline-color: rgba(255, 183, 197, 0.08);
+  --border-glow: rgba(255, 107, 157, 0.4);
+  --grid-color: rgba(255, 183, 197, 0.04);
+}
+
+[data-theme="cherry-blossom"] body {
+  background-image:
+    radial-gradient(ellipse at 20% 80%, rgba(255, 107, 157, 0.06) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 20%, rgba(255, 183, 197, 0.06) 0%, transparent 50%),
+    linear-gradient(rgba(26, 10, 18, 0.92), rgba(26, 10, 18, 0.92)),
+    url('data:image/svg+xml;utf8,<svg width="60" height="60" xmlns="http://www.w3.org/2000/svg"><circle cx="30" cy="30" r="1.5" fill="rgba(255,183,197,0.2)"/><path d="M30 20 Q35 25 30 30 Q25 25 30 20" fill="rgba(255,107,157,0.08)"/></svg>');
+  background-attachment: fixed;
+}
+
+[data-theme="cherry-blossom"] h1,
+[data-theme="cherry-blossom"] h2,
+[data-theme="cherry-blossom"] h3 {
+  color: var(--neon-pink);
+  text-shadow: 0 0 8px rgba(255, 107, 157, 0.6), 0 0 20px rgba(255, 183, 197, 0.3);
+  font-family: var(--font-display);
+}
+
+[data-theme="cherry-blossom"] .header::after {
+  background: var(--neon-pink);
+  box-shadow: 0 0 12px var(--neon-pink);
+}
+
+[data-theme="cherry-blossom"] .scanline {
+  background: linear-gradient(to bottom, transparent, rgba(255, 183, 197, 0.08), transparent);
+}
+
+[data-theme="cherry-blossom"] button {
+  color: var(--neon-pink);
+  border-color: var(--neon-pink);
+  box-shadow: 0 0 5px rgba(255, 107, 157, 0.2) inset, 0 0 5px rgba(255, 107, 157, 0.2);
+}
+
+[data-theme="cherry-blossom"] button:hover {
+  background: rgba(255, 107, 157, 0.12);
+  box-shadow: 0 0 15px rgba(255, 107, 157, 0.5) inset, 0 0 15px rgba(255, 107, 157, 0.5);
+  text-shadow: 0 0 5px var(--neon-pink);
+}
+
+[data-theme="cherry-blossom"] input,
+[data-theme="cherry-blossom"] textarea,
+[data-theme="cherry-blossom"] select {
+  border-color: rgba(255, 107, 157, 0.5);
+  background: rgba(26, 10, 18, 0.85);
+}
+
+[data-theme="cherry-blossom"] input:focus,
+[data-theme="cherry-blossom"] textarea:focus {
+  box-shadow: 0 0 8px rgba(255, 107, 157, 0.5);
+  border-color: var(--neon-pink);
+}
+
+[data-theme="cherry-blossom"] .composer-box {
+  border-color: rgba(255, 107, 157, 0.3);
+  box-shadow: 0 0 15px rgba(0,0,0,0.5), inset 0 0 50px rgba(255, 107, 157, 0.04);
+}
+
+[data-theme="cherry-blossom"] .post-card:hover {
+  border-color: rgba(255, 107, 157, 0.45);
+  box-shadow: 0 0 12px rgba(255, 107, 157, 0.15);
+}
+
+[data-theme="cherry-blossom"] .replies-section {
+  border-left-color: rgba(255, 183, 197, 0.3);
+}
+
+[data-theme="cherry-blossom"] .composer-reply {
+  border-color: rgba(255, 107, 157, 0.15);
+}
+
+[data-theme="cherry-blossom"] ::-webkit-scrollbar-thumb {
+  background: var(--neon-pink);
+}
+
+/* ── 2. DEMON SLAYER ── */
+[data-theme="demon-slayer"] {
+  --bg-color: #0a0005;
+  --bg-panel: rgba(25, 0, 15, 0.8);
+  --neon-cyan: #e63946;
+  --neon-pink: #c77dff;
+  --neon-green: #ff4d6d;
+  --neon-yellow: #ffd60a;
+  --text-main: #f5e6d3;
+  --text-muted: #8b6f77;
+  --font-display: 'Cinzel Decorative', serif;
+  --font-mono: 'Sawarabi Mincho', serif;
+  --scanline-color: rgba(230, 57, 70, 0.08);
+  --border-glow: rgba(230, 57, 70, 0.4);
+  --grid-color: rgba(199, 125, 255, 0.03);
+}
+
+[data-theme="demon-slayer"] body {
+  background-image:
+    radial-gradient(ellipse at 15% 85%, rgba(230, 57, 70, 0.09) 0%, transparent 55%),
+    radial-gradient(ellipse at 85% 15%, rgba(199, 125, 255, 0.09) 0%, transparent 55%),
+    linear-gradient(rgba(10, 0, 5, 0.93), rgba(10, 0, 5, 0.93)),
+    url('data:image/svg+xml;utf8,<svg width="40" height="40" xmlns="http://www.w3.org/2000/svg"><path d="M0 0 L40 40 M40 0 L0 40" stroke="rgba(230,57,70,0.04)" stroke-width="0.5"/></svg>');
+  background-attachment: fixed;
+}
+
+[data-theme="demon-slayer"] h1,
+[data-theme="demon-slayer"] h2,
+[data-theme="demon-slayer"] h3 {
+  color: var(--neon-cyan);
+  text-shadow: 0 0 10px rgba(230, 57, 70, 0.7), 0 0 25px rgba(199, 125, 255, 0.3);
+  font-family: var(--font-display);
+}
+
+[data-theme="demon-slayer"] .header::after {
+  background: linear-gradient(90deg, var(--neon-cyan), var(--neon-pink));
+  box-shadow: 0 0 12px var(--neon-cyan);
+}
+
+[data-theme="demon-slayer"] .scanline {
+  background: linear-gradient(to bottom, transparent, rgba(230, 57, 70, 0.08), transparent);
+}
+
+[data-theme="demon-slayer"] button {
+  color: var(--neon-cyan);
+  border-color: var(--neon-cyan);
+  box-shadow: 0 0 5px rgba(230, 57, 70, 0.2) inset, 0 0 5px rgba(230, 57, 70, 0.2);
+}
+
+[data-theme="demon-slayer"] button:hover {
+  background: rgba(230, 57, 70, 0.12);
+  box-shadow: 0 0 15px rgba(230, 57, 70, 0.5) inset, 0 0 15px rgba(230, 57, 70, 0.5);
+  text-shadow: 0 0 5px var(--neon-cyan);
+}
+
+[data-theme="demon-slayer"] input,
+[data-theme="demon-slayer"] textarea,
+[data-theme="demon-slayer"] select {
+  border-color: rgba(230, 57, 70, 0.5);
+  background: rgba(10, 0, 5, 0.9);
+}
+
+[data-theme="demon-slayer"] input:focus,
+[data-theme="demon-slayer"] textarea:focus {
+  box-shadow: 0 0 8px rgba(230, 57, 70, 0.55);
+  border-color: var(--neon-cyan);
+}
+
+[data-theme="demon-slayer"] .composer-box {
+  border-color: rgba(230, 57, 70, 0.3);
+  box-shadow: 0 0 15px rgba(0,0,0,0.5), inset 0 0 50px rgba(230, 57, 70, 0.04);
+}
+
+[data-theme="demon-slayer"] .post-card:hover {
+  border-color: rgba(230, 57, 70, 0.45);
+  box-shadow: 0 0 12px rgba(230, 57, 70, 0.15);
+}
+
+[data-theme="demon-slayer"] .replies-section {
+  border-left-color: rgba(199, 125, 255, 0.3);
+}
+
+[data-theme="demon-slayer"] .composer-reply {
+  border-color: rgba(230, 57, 70, 0.15);
+}
+
+[data-theme="demon-slayer"] ::-webkit-scrollbar-thumb {
+  background: var(--neon-cyan);
+}
+
+[data-theme="demon-slayer"] ::-webkit-scrollbar-thumb:hover {
+  background: var(--neon-pink);
+}
+
+/* ── 3. POKEMON ── */
+[data-theme="pokemon"] {
+  --bg-color: #0d1b2a;
+  --bg-panel: rgba(15, 30, 55, 0.8);
+  --neon-cyan: #ffcb05;
+  --neon-pink: #3b4cca;
+  --neon-green: #4caf50;
+  --neon-yellow: #ff6f61;
+  --text-main: #e8f4fd;
+  --text-muted: #7a9ab5;
+  --font-display: 'Fredoka One', cursive;
+  --font-mono: 'Nunito', sans-serif;
+  --scanline-color: rgba(255, 203, 5, 0.06);
+  --border-glow: rgba(255, 203, 5, 0.4);
+  --grid-color: rgba(59, 76, 202, 0.04);
+}
+
+[data-theme="pokemon"] body {
+  background-image:
+    radial-gradient(circle at 50% 50%, rgba(59, 76, 202, 0.08) 0%, transparent 60%),
+    radial-gradient(ellipse at 90% 10%, rgba(255, 203, 5, 0.07) 0%, transparent 40%),
+    linear-gradient(rgba(13, 27, 42, 0.9), rgba(13, 27, 42, 0.9)),
+    url('data:image/svg+xml;utf8,<svg width="50" height="50" xmlns="http://www.w3.org/2000/svg"><circle cx="25" cy="25" r="10" fill="none" stroke="rgba(255,203,5,0.04)" stroke-width="1"/><line x1="15" y1="25" x2="35" y2="25" stroke="rgba(255,203,5,0.05)" stroke-width="0.5"/></svg>');
+  background-attachment: fixed;
+}
+
+[data-theme="pokemon"] h1,
+[data-theme="pokemon"] h2,
+[data-theme="pokemon"] h3 {
+  color: var(--neon-cyan);
+  text-shadow: 0 0 10px rgba(255, 203, 5, 0.6), 0 0 25px rgba(59, 76, 202, 0.4);
+  font-family: var(--font-display);
+  letter-spacing: 3px;
+}
+
+[data-theme="pokemon"] .header::after {
+  background: linear-gradient(90deg, var(--neon-cyan), var(--neon-pink), var(--neon-cyan));
+  box-shadow: 0 0 12px var(--neon-cyan);
+}
+
+[data-theme="pokemon"] .scanline {
+  background: linear-gradient(to bottom, transparent, rgba(255, 203, 5, 0.06), transparent);
+}
+
+[data-theme="pokemon"] button {
+  color: var(--neon-cyan);
+  border-color: var(--neon-cyan);
+  box-shadow: 0 0 5px rgba(255, 203, 5, 0.2) inset, 0 0 5px rgba(255, 203, 5, 0.2);
+}
+
+[data-theme="pokemon"] button:hover {
+  background: rgba(255, 203, 5, 0.1);
+  box-shadow: 0 0 15px rgba(255, 203, 5, 0.5) inset, 0 0 15px rgba(255, 203, 5, 0.5);
+  text-shadow: 0 0 5px var(--neon-cyan);
+}
+
+[data-theme="pokemon"] input,
+[data-theme="pokemon"] textarea,
+[data-theme="pokemon"] select {
+  border-color: rgba(255, 203, 5, 0.45);
+  background: rgba(13, 27, 42, 0.9);
+}
+
+[data-theme="pokemon"] input:focus,
+[data-theme="pokemon"] textarea:focus {
+  box-shadow: 0 0 8px rgba(255, 203, 5, 0.5);
+  border-color: var(--neon-cyan);
+}
+
+[data-theme="pokemon"] .composer-box {
+  border-color: rgba(255, 203, 5, 0.3);
+  box-shadow: 0 0 15px rgba(0,0,0,0.5), inset 0 0 50px rgba(255, 203, 5, 0.03);
+}
+
+[data-theme="pokemon"] .post-card:hover {
+  border-color: rgba(255, 203, 5, 0.45);
+  box-shadow: 0 0 12px rgba(255, 203, 5, 0.12);
+}
+
+[data-theme="pokemon"] .replies-section {
+  border-left-color: rgba(255, 203, 5, 0.3);
+}
+
+[data-theme="pokemon"] .composer-reply {
+  border-color: rgba(255, 203, 5, 0.15);
+}
+
+[data-theme="pokemon"] ::-webkit-scrollbar-thumb {
+  background: var(--neon-cyan);
+}
+
+[data-theme="pokemon"] ::-webkit-scrollbar-thumb:hover {
+  background: var(--neon-pink);
+}
+
+/* ── 4. AESTHETIC ── */
+[data-theme="aesthetic"] {
+  --bg-color: #0f0a1e;
+  --bg-panel: rgba(20, 12, 40, 0.75);
+  --neon-cyan: #c77dff;
+  --neon-pink: #e0aaff;
+  --neon-green: #9b5de5;
+  --neon-yellow: #f15bb5;
+  --text-main: #f0e6ff;
+  --text-muted: #8572a8;
+  --font-display: 'Playfair Display', serif;
+  --font-mono: 'DM Sans', sans-serif;
+  --scanline-color: rgba(199, 125, 255, 0.07);
+  --border-glow: rgba(199, 125, 255, 0.4);
+  --grid-color: rgba(224, 170, 255, 0.03);
+}
+
+[data-theme="aesthetic"] body {
+  background-image:
+    radial-gradient(ellipse at 30% 70%, rgba(155, 93, 229, 0.1) 0%, transparent 50%),
+    radial-gradient(ellipse at 70% 30%, rgba(241, 91, 181, 0.1) 0%, transparent 50%),
+    radial-gradient(ellipse at 50% 50%, rgba(199, 125, 255, 0.05) 0%, transparent 70%),
+    linear-gradient(rgba(15, 10, 30, 0.93), rgba(15, 10, 30, 0.93)),
+    url('data:image/svg+xml;utf8,<svg width="30" height="30" xmlns="http://www.w3.org/2000/svg"><circle cx="15" cy="15" r="0.8" fill="rgba(199,125,255,0.18)"/></svg>');
+  background-attachment: fixed;
+}
+
+[data-theme="aesthetic"] h1,
+[data-theme="aesthetic"] h2,
+[data-theme="aesthetic"] h3 {
+  color: var(--neon-cyan);
+  text-shadow: 0 0 10px rgba(199, 125, 255, 0.7), 0 0 30px rgba(241, 91, 181, 0.3);
+  font-family: var(--font-display);
+  font-style: italic;
+  letter-spacing: 4px;
+}
+
+[data-theme="aesthetic"] .header::after {
+  background: linear-gradient(90deg, var(--neon-yellow), var(--neon-cyan), var(--neon-pink));
+  box-shadow: 0 0 12px var(--neon-cyan);
+}
+
+[data-theme="aesthetic"] .scanline {
+  background: linear-gradient(to bottom, transparent, rgba(199, 125, 255, 0.07), transparent);
+}
+
+[data-theme="aesthetic"] button {
+  color: var(--neon-cyan);
+  border-color: var(--neon-cyan);
+  box-shadow: 0 0 5px rgba(199, 125, 255, 0.2) inset, 0 0 5px rgba(199, 125, 255, 0.2);
+}
+
+[data-theme="aesthetic"] button:hover {
+  background: rgba(199, 125, 255, 0.1);
+  box-shadow: 0 0 15px rgba(199, 125, 255, 0.6) inset, 0 0 15px rgba(199, 125, 255, 0.6);
+  text-shadow: 0 0 5px var(--neon-cyan);
+}
+
+[data-theme="aesthetic"] input,
+[data-theme="aesthetic"] textarea,
+[data-theme="aesthetic"] select {
+  border-color: rgba(199, 125, 255, 0.45);
+  background: rgba(15, 10, 30, 0.9);
+}
+
+[data-theme="aesthetic"] input:focus,
+[data-theme="aesthetic"] textarea:focus {
+  box-shadow: 0 0 8px rgba(199, 125, 255, 0.55);
+  border-color: var(--neon-cyan);
+}
+
+[data-theme="aesthetic"] .composer-box {
+  border-color: rgba(199, 125, 255, 0.25);
+  box-shadow: 0 0 15px rgba(0,0,0,0.5), inset 0 0 50px rgba(199, 125, 255, 0.04);
+}
+
+[data-theme="aesthetic"] .post-card:hover {
+  border-color: rgba(199, 125, 255, 0.4);
+  box-shadow: 0 0 12px rgba(199, 125, 255, 0.15);
+}
+
+[data-theme="aesthetic"] .replies-section {
+  border-left-color: rgba(199, 125, 255, 0.3);
+}
+
+[data-theme="aesthetic"] .composer-reply {
+  border-color: rgba(199, 125, 255, 0.12);
+}
+
+[data-theme="aesthetic"] ::-webkit-scrollbar-thumb {
+  background: var(--neon-cyan);
+}
+
+[data-theme="aesthetic"] ::-webkit-scrollbar-thumb:hover {
+  background: var(--neon-yellow);
+}
+
+/* ── 5. CLASSROOM ── */
+[data-theme="classroom"] {
+  --bg-color: #0b1a0e;
+  --bg-panel: rgba(10, 30, 15, 0.8);
+  --neon-cyan: #4ade80;
+  --neon-pink: #fbbf24;
+  --neon-green: #86efac;
+  --neon-yellow: #f59e0b;
+  --text-main: #ecfdf5;
+  --text-muted: #6b9e7e;
+  --font-display: 'Special Elite', cursive;
+  --font-mono: 'Courier Prime', monospace;
+  --scanline-color: rgba(74, 222, 128, 0.06);
+  --border-glow: rgba(74, 222, 128, 0.4);
+  --grid-color: rgba(74, 222, 128, 0.04);
+}
+
+[data-theme="classroom"] body {
+  background-image:
+    linear-gradient(rgba(11, 26, 14, 0.93), rgba(11, 26, 14, 0.93)),
+    url('data:image/svg+xml;utf8,<svg width="80" height="80" xmlns="http://www.w3.org/2000/svg"><line x1="0" y1="40" x2="80" y2="40" stroke="rgba(74,222,128,0.07)" stroke-width="1"/><line x1="40" y1="0" x2="40" y2="80" stroke="rgba(74,222,128,0.03)" stroke-width="0.5"/></svg>');
+  background-attachment: fixed;
+}
+
+[data-theme="classroom"] h1,
+[data-theme="classroom"] h2,
+[data-theme="classroom"] h3 {
+  color: var(--neon-cyan);
+  text-shadow: 0 0 8px rgba(74, 222, 128, 0.5), 0 0 20px rgba(74, 222, 128, 0.2);
+  font-family: var(--font-display);
+  letter-spacing: 3px;
+}
+
+[data-theme="classroom"] .header::after {
+  background: var(--neon-cyan);
+  box-shadow: 0 0 10px var(--neon-cyan);
+}
+
+[data-theme="classroom"] .scanline {
+  background: linear-gradient(to bottom, transparent, rgba(74, 222, 128, 0.06), transparent);
+}
+
+[data-theme="classroom"] button {
+  color: var(--neon-cyan);
+  border-color: var(--neon-cyan);
+  box-shadow: 0 0 5px rgba(74, 222, 128, 0.2) inset, 0 0 5px rgba(74, 222, 128, 0.2);
+}
+
+[data-theme="classroom"] button:hover {
+  background: rgba(74, 222, 128, 0.1);
+  box-shadow: 0 0 15px rgba(74, 222, 128, 0.5) inset, 0 0 15px rgba(74, 222, 128, 0.5);
+  text-shadow: 0 0 5px var(--neon-cyan);
+}
+
+[data-theme="classroom"] input,
+[data-theme="classroom"] textarea,
+[data-theme="classroom"] select {
+  border-color: rgba(74, 222, 128, 0.45);
+  background: rgba(11, 26, 14, 0.9);
+}
+
+[data-theme="classroom"] input:focus,
+[data-theme="classroom"] textarea:focus {
+  box-shadow: 0 0 8px rgba(74, 222, 128, 0.5);
+  border-color: var(--neon-cyan);
+}
+
+[data-theme="classroom"] .composer-box {
+  border-color: rgba(74, 222, 128, 0.3);
+  box-shadow: 0 0 15px rgba(0,0,0,0.5), inset 0 0 50px rgba(74, 222, 128, 0.03);
+}
+
+[data-theme="classroom"] .post-card:hover {
+  border-color: rgba(74, 222, 128, 0.45);
+  box-shadow: 0 0 12px rgba(74, 222, 128, 0.12);
+}
+
+[data-theme="classroom"] .replies-section {
+  border-left-color: rgba(74, 222, 128, 0.3);
+}
+
+[data-theme="classroom"] .composer-reply {
+  border-color: rgba(74, 222, 128, 0.12);
+}
+
+[data-theme="classroom"] ::-webkit-scrollbar-thumb {
+  background: var(--neon-cyan);
+}
+
+[data-theme="classroom"] ::-webkit-scrollbar-thumb:hover {
+  background: var(--neon-pink);
+}
